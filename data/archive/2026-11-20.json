@@ -752,7 +752,13 @@
 "score": 6,
 "key_points": [],
 "day": "2026-11-20",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/airoom"
+}
+]
 },
 {
 "title": "Spellar for Chrome",

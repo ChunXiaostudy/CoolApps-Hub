@@ -184,7 +184,13 @@
 "pricing": "未知",
 "score": 7,
 "day": "2026-11-26",
-"rank": 9.98
+"rank": 9.98,
+"also": [
+{
+"source": "Show HN",
+"link": "https://archive95.net/"
+}
+]
 },
 {
 "title": "Show HN: Brickie – Deploy sandboxes in your own AWS account",
