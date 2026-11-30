@@ -1,0 +1,109 @@
+{
+ "week": "2026-W48",
+ "range": "2026-11-23 ~ 2026-11-29",
+ "partial": false,
+ "generated": "2026-11-30T09:43:46.008870+00:00",
+ "summary": "本周最让人怀疑人生的是体积这一块。有人纯用 x86-64 NASM 汇编写 LLM，12KB 跑 Qwen3-0.6B 推理，22KB 做成裸机可启动系统，还附一个带盲文 TUI 的 Mini-GPT 训练器，零 C、零依赖 [1]；另一边一个仅 52 KB 的 WebAssembly 引擎，能在浏览器标签页里跑 Qwen3.5-2B [2]。两件事放一起看，好像“大模型很重”这个前提本身需要重新论证一下。\n\n老东西复活是另一条主线。浏览器里重新跑起老 Nvidia 与 ATI 显卡技术演示的在线画廊 [3]，配上被修复并现代化的 Palm/HP TouchPad webOS——webOS 应用还能跑到 Android、Mac、Windows 和 Linux 上 [15]，怀旧浓度直接拉满。兼容层的野心也更大：把 macOS 的 XNU 内核做成 Linux 可加载模块，让 arm64 Linux 也有 macOS 兼容环境 [6]；另一边 Xbox Series 兼容层在 Windows 上原生运行主机游戏代码 [5]，还有个 Rust 写、专为 RTX 调校并支持 DLSS 与帧生成的版本 [18]。\n\nAI Agent 正从单人玩具变成团队工位。opengame 把 20+ 编程智能体变成 AI 游戏工作室，内置 100+ 可二次创作的小游戏，可发布到微信、抖音、TikTok、itch.io [8]；OpenComputer 开源云端编程 Agent 能跑在自己的 AWS、GCP 或 Azure 账号里，首个提交 24 秒，一台 VM 服务全队 [9]；Fleetlayer 则专治多个 Claude Code 会话并行时的账号切换和跨机不通 [16]。方法论也进了 skill：一个是把可证伪假设测试法做成循环，生成假设、改代码、跑测试并留下报告 [12]，另一个来自前 Cursor 工程师，把 prompt 变成经形式化验证、可直接上生产的代码 [20]。\n\n当然，也有人给“全都重写一遍”的冲动踩了刹车：fast-anything 先剖析 Python、Node、Ruby 应用，只让编码智能体移植最慢的 5% 热点函数并验证行为一致 [7]。省资源这件事还有 agy-fast，这个非侵入式 MCP 插件宣称减少 34% LLM 回合、31% token 配额和 40% 上传流量，同时不动原生界面和 diff [14]；Mason 则用 DuckDB 列式引擎做 Postgres 只读副本，不用啃 ClickHouse 也能加速分析查询 [13]。\n\n最后是本周的小而美专场：浏览器版旧金山机场迷你复刻带实时航班、真实空管、AirTrain、BART 和一堆彩蛋 [4]；DragDropMath 让你拖符号学数学，系统只允许走正确的一步，靠手感体会式子怎么化简 [10]；还有人用英国政府 LIDAR 和 OpenStreetMap 数据在网页里 3D 开车逛自己的村庄，顺带做了比赛和多人模式 [11]。轻松的还有球落下你来下注的 bouncemarket [17]，以及让你扮演 LLM 子智能体替它跑腿、在 HN 拿到 279 分的 worker755 [19]。",
+ "items": [
+  {
+   "title": "llm.asm",
+   "link": "https://github.com/alesha-pro/llm.asm",
+   "source": "GitHub"
+  },
+  {
+   "title": "52 KB WebAssembly 引擎",
+   "link": "https://tesseracted.com/experiments-llm-os/",
+   "source": "Show HN"
+  },
+  {
+   "title": "GPU Demo Gallery",
+   "link": "https://gpu-demo-gallery.pages.dev/",
+   "source": "Show HN"
+  },
+  {
+   "title": "SFO 微型复刻",
+   "link": "https://tinysfo.com/",
+   "source": "Show HN"
+  },
+  {
+   "title": "xcl",
+   "link": "https://github.com/ivall/xcl",
+   "source": "GitHub"
+  },
+  {
+   "title": "xnulinux",
+   "link": "https://github.com/AFK-surf/xnulinux",
+   "source": "GitHub"
+  },
+  {
+   "title": "fast-anything",
+   "link": "https://github.com/EL4CTEO/fast-anything",
+   "source": "GitHub"
+  },
+  {
+   "title": "opengame",
+   "link": "https://github.com/nexu-io/opengame",
+   "source": "GitHub"
+  },
+  {
+   "title": "OpenComputer",
+   "link": "https://github.com/diggerhq/opencomputer",
+   "source": "Show HN"
+  },
+  {
+   "title": "DragDropMath",
+   "link": "https://dragdropmath.com/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Drive around my village in 3D",
+   "link": "https://cherwellvalleymotorclub.app",
+   "source": "Show HN"
+  },
+  {
+   "title": "Falsifiable Hypothesis Agent Skill",
+   "link": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Mason",
+   "link": "https://masondata.ai/",
+   "source": "Show HN"
+  },
+  {
+   "title": "agy-fast",
+   "link": "https://github.com/INK-Q/agy-fast",
+   "source": "GitHub"
+  },
+  {
+   "title": "webOS Community Edition / Lunacy / Luna DE",
+   "link": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Fleetlayer",
+   "link": "https://fleetlayer.ai/",
+   "source": "Show HN"
+  },
+  {
+   "title": "bouncemarket",
+   "link": "https://bouncemarket.minhanhday.com/",
+   "source": "Show HN"
+  },
+  {
+   "title": "VIctory-NVIDIA",
+   "link": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+   "source": "GitHub"
+  },
+  {
+   "title": "worker755",
+   "link": "https://github.com/gulivan/worker755",
+   "source": "Show HN"
+  },
+  {
+   "title": "100x-engineer-skill",
+   "link": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "source": "GitHub"
+  }
+ ]
+}
