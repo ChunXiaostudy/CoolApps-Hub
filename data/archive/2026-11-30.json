@@ -31,7 +31,13 @@
 "pricing": "开源",
 "score": 8,
 "day": "2026-11-30",
-"rank": 11.36
+"rank": 11.36,
+"also": [
+{
+"source": "BetaList",
+"link": "https://betalist.com/startups/captal?utm_campaign=startup-203401&utm_medium=atom&utm_source=newsfeed"
+}
+]
 },
 {
 "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
