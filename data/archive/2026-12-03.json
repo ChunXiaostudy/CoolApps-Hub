@@ -899,7 +899,13 @@
 "pricing": "未知",
 "score": 7,
 "day": "2026-12-03",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "BetaList",
+"link": "https://betalist.com/startups/orbitdating?utm_campaign=startup-204499&utm_medium=atom&utm_source=newsfeed"
+}
+]
 },
 {
 "title": "Rankhog – Finds Reddit threads asking for what you sell and drafts replies",
@@ -1451,7 +1457,13 @@
 "score": 4,
 "key_points": [],
 "day": "2026-12-03",
-"rank": 4.5
+"rank": 4.5,
+"also": [
+{
+"source": "碳索储能网",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ISFY0dFNzMlFXN0htczgwc3I4ZXJ6VkpKbHg3YThrQ1NsZTRqWnluek12ZjZCdDNfWTBNS0Z3RlU3THJ6SnltZmFEOVpQaERBUnhrWGRTLVE5YVF5cXYw?oc=5"
+}
+]
 },
 {
 "title": "南宁汽车集团旗下两款新能源轻型商用车正式上市- 中国日报网",
