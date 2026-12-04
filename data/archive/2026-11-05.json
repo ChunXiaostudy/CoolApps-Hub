@@ -1203,7 +1203,13 @@
 "score": 6,
 "key_points": [],
 "day": "2026-11-05",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/1send"
+}
+]
 },
 {
 "title": "微诗：从诗入画、且唱且行，这款免费 app 把诗装进手机",
