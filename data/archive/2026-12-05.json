@@ -1,0 +1,213 @@
+[
+{
+"title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+"link": "https://github.com/weavon/weavon",
+"date": "2026-12-04T16:03:19+00:00",
+"pop": "▲ 237 points",
+"source": "Show HN",
+"source_group": "Show HN",
+"home": "",
+"thin": false,
+"badge": "",
+"id": "13935a87102c",
+"keep": true,
+"name": "Weavon",
+"summary": "用安全 Rust 写的 Pandoc 3.13 直接替代品，单个 9.3 MB 二进制，还自带纯 Rust PDF 引擎，不装 TeX Live 也能出 PDF。",
+"why": "99.93% 兼容率还快 15-50 倍，体积从 195 MB 缩到 9.3 MB。",
+"audience": "写文档流水线的开发者",
+"section": "开发者工具",
+"tags": [
+"开源",
+"终端 CLI",
+"开发运维"
+],
+"platform": [
+"Mac",
+"CLI"
+],
+"pricing": "开源",
+"score": 9,
+"day": "2026-12-05",
+"rank": 12.43
+},
+{
+"title": "seeARMS/keystone",
+"link": "https://github.com/seeARMS/keystone",
+"date": "2026-12-01T19:40:17Z",
+"pop": "★ 745",
+"image": "https://avatars.githubusercontent.com/u/3957773?v=4",
+"shot": "https://opengraph.githubassets.com/1/seeARMS/keystone",
+"source": "GitHub",
+"source_group": "GitHub",
+"home": "",
+"thin": false,
+"badge": "",
+"id": "af40a9a2324c",
+"keep": true,
+"name": "keystone",
+"summary": "为 UniFi Protect 打造的免费开源「AI 钥匙」：自然语言搜索、事件描述，还能用本地模型做第三方摄像头检测。",
+"why": "监控录像能直接用人话检索，且全在本地跑。",
+"audience": "自建监控的折腾党",
+"section": "开发者工具",
+"tags": [
+"本地 AI",
+"开源",
+"隐私安全"
+],
+"platform": [],
+"pricing": "开源",
+"score": 8,
+"day": "2026-12-05",
+"rank": 11.22
+},
+{
+"title": "3kh0/portal-2",
+"link": "https://github.com/3kh0/portal-2",
+"date": "2026-11-30T16:18:53Z",
+"pop": "★ 517",
+"image": "https://avatars.githubusercontent.com/u/58097612?v=4",
+"shot": "https://opengraph.githubassets.com/1/3kh0/portal-2",
+"source": "GitHub",
+"source_group": "GitHub",
+"home": "",
+"thin": false,
+"badge": "",
+"id": "c32489a363e8",
+"keep": true,
+"name": "Portal 2 源代码",
+"summary": "Portal 2 的完整源代码公开，还带着《半条命2：第三章》等 Source 引擎遗留内容",
+"why": "能翻到 Valve 没用上的老东西",
+"audience": "游戏开发者与玩家",
+"section": "开发者工具",
+"tags": [
+"开源",
+"游戏娱乐"
+],
+"platform": [],
+"pricing": "开源",
+"score": 8,
+"day": "2026-12-05",
+"rank": 11.13
+},
+{
+"title": "sarvarbekabdupattoyev/dictator-win",
+"link": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+"date": "2026-12-03T11:33:09Z",
+"pop": "★ 752",
+"image": "https://avatars.githubusercontent.com/u/64975577?v=4",
+"shot": "https://opengraph.githubassets.com/1/sarvarbekabdupattoyev/dictator-win",
+"source": "GitHub",
+"source_group": "GitHub",
+"home": "",
+"thin": false,
+"badge": "",
+"id": "360e890db0b2",
+"keep": true,
+"name": "Dictator for Windows",
+"summary": "Windows 上的语音听写 AI agent，你说什么它就在任意应用里打出来，支持多模型和 Telegram 联动。",
+"why": "跨应用的全局听写，Windows 上少见的顺手方案。",
+"audience": "Windows 重度文字用户",
+"section": "效率工具",
+"tags": [
+"AI Agent",
+"开源",
+"生产力"
+],
+"platform": [
+"Windows"
+],
+"pricing": "开源",
+"score": 7,
+"day": "2026-12-05",
+"rank": 10.23
+},
+{
+"title": "Lilpez/LPZ-Framegen",
+"link": "https://github.com/Lilpez/LPZ-Framegen",
+"date": "2026-11-29T16:33:46Z",
+"pop": "★ 546",
+"image": "https://avatars.githubusercontent.com/u/62827299?v=4",
+"shot": "https://opengraph.githubassets.com/1/Lilpez/LPZ-Framegen",
+"source": "GitHub",
+"source_group": "GitHub",
+"home": "",
+"thin": false,
+"badge": "",
+"id": "f7c157f59660",
+"keep": true,
+"name": "LPZ-Framegen",
+"summary": "为越狱 PS5 提供帧生成的开源项目，能把 30 FPS 的游戏推到 60 FPS",
+"why": "MihawkGen + Guard 加上 Lossless Scaling 的组合玩法",
+"audience": "PS5 越狱玩家",
+"section": "开发者工具",
+"tags": [
+"开源",
+"游戏娱乐"
+],
+"platform": [
+"PS5"
+],
+"pricing": "开源",
+"score": 7,
+"day": "2026-12-05",
+"rank": 10.14
+},
+{
+"title": "Coinask – An AI crypto assistant that explains your portfolio and trades on approval",
+"link": "https://betalist.com/startups/coinask?utm_campaign=startup-203746&utm_medium=atom&utm_source=newsfeed",
+"date": "2026-12-04T11:40:00+00:00",
+"source": "BetaList",
+"source_group": "BetaList",
+"home": "",
+"thin": false,
+"badge": "",
+"pop": null,
+"id": "1de5117cf6d2",
+"keep": true,
+"name": "Coinask",
+"summary": "连上交易所 API 就能统一看持仓、扣费后真实盈亏和仓位分布，还能直接提问「今天为什么跌」。",
+"why": "AI 只基于你自己的数据回答，下单前还得你点同意。",
+"audience": "多交易所持币的加密用户",
+"section": "AI 原生应用",
+"tags": [
+"AI Agent",
+"金融记账"
+],
+"platform": [
+"Web"
+],
+"pricing": "未知",
+"score": 6,
+"day": "2026-12-05",
+"rank": 7.0
+},
+{
+"title": "Sonos adds iPhone home screen widgets to its iOS app",
+"link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+"date": "2026-12-04T16:00:12+00:00",
+"source": "The Verge",
+"source_group": "The Verge",
+"home": "",
+"thin": false,
+"badge": "",
+"pop": null,
+"id": "b3b3c9618e2f",
+"keep": true,
+"name": "Sonos",
+"summary": "Sonos 的 iPhone 应用加入了三个主屏小组件，不用打开 App 就能控制播放和收藏。",
+"why": "「最近播放」一点就续播，懒人福音。",
+"audience": "Sonos 用户",
+"section": "消费与生活",
+"tags": [
+"音频音乐",
+"智能家居"
+],
+"platform": [
+"iOS"
+],
+"pricing": "免费",
+"score": 4,
+"day": "2026-12-05",
+"rank": 5.0
+}
+]
