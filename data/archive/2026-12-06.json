@@ -87,7 +87,13 @@
 "pricing": "开源",
 "score": 7,
 "day": "2026-12-06",
-"rank": 10.5
+"rank": 10.5,
+"also": [
+{
+"source": "GitHub",
+"link": "https://github.com/larpcity/larp"
+}
+]
 },
 {
 "title": "openai/mcpfs",
