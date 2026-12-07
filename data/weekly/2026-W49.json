@@ -1,0 +1,109 @@
+{
+ "week": "2026-W49",
+ "range": "2026-11-30 ~ 2026-12-06",
+ "partial": false,
+ "generated": "2026-12-07T09:41:38.498793+00:00",
+ "summary": "这周的开发者工具里，Rust 的存在感格外强。Weavon 是 Pandoc 3.13 的直接替代品，用安全 Rust 写成，单个二进制只有 9.3 MB，还自带纯 Rust 的 PDF 引擎，不装 TeX Live 也能出 PDF，作者给出的数字是 99.93% 兼容率、快 15–50 倍，体积从 195 MB 缩到 9.3 MB [1]。同门的 forma 用 1.2 MB 纯 Rust 重写了无头 Blender，做成给 AI Agent 用的 3D B-rep 建模引擎、CLI 和 MCP 服务 [2]。Captae 则把下载器、本地媒体库和给 AI 助手用的 MCP 接口打包在一起，跨 macOS、Windows、Linux [4]。\n\n既然智能体成了主角，配套工具自然往 MCP 上靠。clara 是给和编码智能体协作的团队准备的项目管理工具，看板就是仓库里的 Markdown，人用 CLI 和网页看板、智能体走 MCP [7]。keystone 给 UniFi Protect 做了免费的本地「AI 钥匙」，能用自然语言搜录像、描述事件，还能用本地模型做第三方摄像头检测 [8]。GoModel 是开源 AI 网关，统一到 OpenAI/Anthropic 兼容接口，顺带看花费、限流、加护栏 [13]。gguf-radar 不运行模型就能检查 GGUF 里藏的恶意代码和投毒对话模板，还能生成干净副本 [10]；WebBrain 则让 Ollama、llama.cpp 这类本地模型自己上网干活 [19]。\n\n硬核折腾派这周也很热闹。Reims-Go 在 x86 Windows 上开一台带图形加速的 macOS 虚拟机，启动器是 Go 写的 [3]；microtun-boot 把后量子安全启动塞进了 ESP32 和 Pico 2 的启动流程 [11]。BoltOS 是从零手写的 x64 爱好操作系统，约 17 万行代码，同时跑在桌面 PC 和 Orange Pi Zero3 上 [16]，而那个约 30 万行的 Zig 桌面环境连合成器和 GUI 工具包都自己造 [14]。larp 用 HLSL 写的兼容层，给 Xbox Series 游戏跑上 Windows 的 D3D12 提供了另一条路 [20]。\n\n性能与图形这边，Warpspec 把 TLA+ 模型检查搬到 GPU 上，作者称比 TLC 快 4600 倍 [9]。浏览器里的 WebGPU AI 工具箱装了五十款图片、视频、音频、PDF 工具，模型下载一次后可离线用，文件不出设备 [18]。想找点视觉灵感，glsl-studies 收了 454 个 GLSL ES 3.00 程序化图形研究，织物、动物毛发、冰川地形、大气光学都有源码和预览 [5]。\n\n最后是几件好玩的事：Portal 2 完整源代码公开，还带着《半条命2：第三章》等 Source 引擎遗留内容 [12]；Hávamál 这门编程语言要求代码写得像古诗，还得押头韵、合格律 [15]；Web MIDI 钢琴练习网页选个 MIDI 文件就能像 Synthesia 一样落音符，循环段落直接用钢琴控制 [17]；ArchLang 则让你用写代码的方式画户型图，再编译成 SVG、DXF、PDF [6]。",
+ "items": [
+  {
+   "title": "Weavon",
+   "link": "https://github.com/weavon/weavon",
+   "source": "Show HN"
+  },
+  {
+   "title": "forma",
+   "link": "https://github.com/wrong-nebula/forma",
+   "source": "GitHub"
+  },
+  {
+   "title": "Reims-Go",
+   "link": "https://github.com/Nwflower/Reims-Go",
+   "source": "GitHub"
+  },
+  {
+   "title": "Captae",
+   "link": "https://github.com/sol1560/Captae",
+   "source": "GitHub"
+  },
+  {
+   "title": "gokayfem/glsl-studies",
+   "link": "https://github.com/gokayfem/glsl-studies",
+   "source": "GitHub"
+  },
+  {
+   "title": "ArchLang",
+   "link": "https://playground.archlang.uk/",
+   "source": "Show HN"
+  },
+  {
+   "title": "clara",
+   "link": "https://github.com/sherwinvishesh/clara",
+   "source": "GitHub"
+  },
+  {
+   "title": "keystone",
+   "link": "https://github.com/seeARMS/keystone",
+   "source": "GitHub"
+  },
+  {
+   "title": "Warpspec",
+   "link": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+   "source": "Show HN"
+  },
+  {
+   "title": "gguf-radar",
+   "link": "https://github.com/Root0ne/gguf-radar",
+   "source": "GitHub"
+  },
+  {
+   "title": "microtun-boot",
+   "link": "https://github.com/microtun/microtun-boot",
+   "source": "Show HN"
+  },
+  {
+   "title": "Portal 2 源代码",
+   "link": "https://github.com/3kh0/portal-2",
+   "source": "GitHub"
+  },
+  {
+   "title": "GoModel",
+   "link": "https://gomodel.enterpilot.io/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Zig 桌面环境",
+   "link": "https://github.com/oxydizer/rediwm",
+   "source": "Show HN"
+  },
+  {
+   "title": "Hávamál 编程语言",
+   "link": "https://joisig.com/code-like-a-viking",
+   "source": "Show HN"
+  },
+  {
+   "title": "BoltOS",
+   "link": "https://github.com/adriantips/boltossource",
+   "source": "Show HN"
+  },
+  {
+   "title": "Web MIDI 钢琴练习网页",
+   "link": "https://piano.alexitc.com",
+   "source": "Show HN"
+  },
+  {
+   "title": "WebGPU 浏览器 AI 工具箱",
+   "link": "https://offlaneai.com/",
+   "source": "Show HN"
+  },
+  {
+   "title": "WebBrain",
+   "link": "https://github.com/webbrain-one/webbrain",
+   "source": "Show HN"
+  },
+  {
+   "title": "larp",
+   "link": "https://github.com/gamingwithhomie/larp",
+   "source": "GitHub"
+  }
+ ]
+}
