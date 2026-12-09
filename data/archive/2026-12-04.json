@@ -684,7 +684,13 @@
 "score": 7,
 "key_points": [],
 "day": "2026-12-04",
-"rank": 9.0
+"rank": 9.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/suncly"
+}
+]
 },
 {
 "title": "Waku Agent",
