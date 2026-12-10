@@ -1248,7 +1248,13 @@
 "score": 5,
 "key_points": [],
 "day": "2026-12-08",
-"rank": 7.0
+"rank": 7.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61"
+}
+]
 },
 {
 "title": "Kindle books are getting author commentaries",
