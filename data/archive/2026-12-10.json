@@ -627,7 +627,13 @@
 "pricing": "开源",
 "score": 7,
 "day": "2026-12-10",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/texthyper"
+}
+]
 },
 {
 "title": "Crew Chief",
@@ -1335,6 +1341,12 @@
 "score": 5,
 "key_points": [],
 "day": "2026-12-10",
-"rank": 5.5
+"rank": 5.5,
+"also": [
+{
+"source": "Midifan",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43dW5OTldzR0FRRkV0dURyOVloX0ZpaDBqdGdPZmJZbDdHaU5MVV80bEMyZHdfazJmZVNCVFRiNVE1bW1IWnVUdC1RQ3JoclZEQ3hUaUdyMA?oc=5"
+}
+]
 }
 ]
