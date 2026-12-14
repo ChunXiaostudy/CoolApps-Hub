@@ -1,0 +1,109 @@
+{
+ "week": "2026-W50",
+ "range": "2026-12-07 ~ 2026-12-13",
+ "partial": false,
+ "generated": "2026-12-14T15:29:53.979934+00:00",
+ "summary": "本周最抓眼的，是一批把“系统”塞进各种奇怪容器的项目。wasmdroid 直接在浏览器标签页里跑起完整的 Android 17（LineageOS 24），底下是真 Linux 内核编译成 WebAssembly，打开网页丢个 APK 就能运行 [1]。不想只停在浏览器的话，vphone-windows 在 x86-64 Windows 上把整台虚拟 iPhone 装进窗口，基于 QEMU 并走 Vulkan 做 GPU 渲染 [15]；iDroid 则用虚拟机的方式，让你打开一个 App 就进入 iOS [20]。simbox 想得更直接：在 Linux 上免虚拟机跑 iOS 等模拟器，把“必须有台 Mac”这道门槛搬走 [7]。还有用 Rust 从零写、代码完全由 LLM 生成的 arm64 操作系统 vibeOS，带桌面，内核仅 739 KiB [2]。\n\nAI Agent 的工具链也越铺越细。sculta 是 1.2 MB 纯 Rust 重写的无头 Blender，面向 AI agent 的 3D B-rep 建模引擎，自带 CLI 和 MCP 服务器 [4]；meshmuse 则做 Blender 的 AI 助手兼 MCP 桥，用本地或云端模型对话，就能在场景里生成物体、材质与灯光 [10]。逆向方向有 zword，号称几秒内反编译整个二进制文件，每个结论都能回溯到原始字节 [13]。再往外，Opsh 通过 SSH 连上 Linux 服务器、在终端里干活 [19]，sleepytoken 趁你睡觉把笔记里的点子交给 AI 编码代理做成项目，顺带消耗闲置 token [8]，all-uncensored-ai 则用一条命令检测设备、挑出最优模型，在 Ollama 上装好并调优 [3]。\n\n本地生成内容也值得围观。ACE Music V1 Flash 能在自己的电脑上把文字变成整首歌，生成速度比播放还快 [6]；Game-Anything 主打“玩游戏，学任何东西”，把 AI 代理、浏览器游戏与游戏化学习串起来 [9]。效率工具方面，RustCord 是不依赖 Electron 或浏览器引擎的原生 Discord 客户端 [14]，Egron 是风格上致敬 Little Snitch 的开源 macOS 防火墙 [16]，GVX 用 gVisor 在非特权进程里跑 Linux 容器，兼容标准 OCI 容器、dind 和本地 k3s [17]，Minimail 则把本地 Gmail 客户端和 MCP 接上，让 Claude、Codex 帮忙读信、起草和发送 [18]。\n\n硬件折腾同样有梗。一位开发者给孩子做了台 NFC 复古游戏机，把卡片放到主机上就能“登录”选游戏，这也是他第一次 3D 打印 [5]；alpstuga-esphome 则直接向 IKEA 空气监测仪传感器的 I²C 总线写数据，绕过官方限制 [12]。再加上自称“官方非官方”、用 Rust 从头写并瞄准 CUDA、桌面与游戏的 NVIDIA Windows 驱动 nvdriver [11]，以及用 Rust 净室重写显卡驱动的野心，这周的关键词大概是：门槛正在被一铲一铲搬走。",
+ "items": [
+  {
+   "title": "wasmdroid",
+   "link": "https://github.com/Aditya1404Sal/wasmdroid",
+   "source": "GitHub"
+  },
+  {
+   "title": "vibeOS",
+   "link": "https://github.com/DimitriFourny/vibeOS",
+   "source": "GitHub"
+  },
+  {
+   "title": "all-uncensored-ai",
+   "link": "https://github.com/51bodila/all-uncensored-ai",
+   "source": "GitHub"
+  },
+  {
+   "title": "sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "source": "GitHub"
+  },
+  {
+   "title": "NFC 复古游戏机",
+   "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
+   "source": "Show HN"
+  },
+  {
+   "title": "ACE Music V1 Flash",
+   "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "source": "GitHub"
+  },
+  {
+   "title": "simbox",
+   "link": "https://github.com/anshpay/simbox",
+   "source": "GitHub"
+  },
+  {
+   "title": "sleepytoken",
+   "link": "https://github.com/erkamyaman/sleepytoken",
+   "source": "GitHub"
+  },
+  {
+   "title": "Game-Anything",
+   "link": "https://github.com/HKUDS/Game-Anything",
+   "source": "GitHub"
+  },
+  {
+   "title": "meshmuse",
+   "link": "https://github.com/liebridunin1973/meshmuse",
+   "source": "GitHub"
+  },
+  {
+   "title": "nvdriver",
+   "link": "https://github.com/nvdriver/nvdriver-windows",
+   "source": "GitHub"
+  },
+  {
+   "title": "alpstuga-esphome",
+   "link": "https://github.com/tuct/alpstuga-esphome",
+   "source": "Show HN"
+  },
+  {
+   "title": "zword",
+   "link": "https://github.com/sai2fast/zword",
+   "source": "GitHub"
+  },
+  {
+   "title": "RustCord",
+   "link": "https://github.com/VRonGitHub/RustCord",
+   "source": "GitHub"
+  },
+  {
+   "title": "vphone-windows",
+   "link": "https://github.com/atomsprout/vphone-windows",
+   "source": "GitHub"
+  },
+  {
+   "title": "Egron",
+   "link": "https://github.com/Azzurriii/egron",
+   "source": "Show HN"
+  },
+  {
+   "title": "GVX",
+   "link": "https://github.com/gfire-sigs/gvx",
+   "source": "Show HN"
+  },
+  {
+   "title": "Minimail",
+   "link": "https://github.com/riseandignite/minimail",
+   "source": "Show HN"
+  },
+  {
+   "title": "Opsh",
+   "link": "https://opsh.dev/",
+   "source": "Show HN"
+  },
+  {
+   "title": "iDroid",
+   "link": "https://github.com/tiann/iDroid",
+   "source": "GitHub"
+  }
+ ]
+}
