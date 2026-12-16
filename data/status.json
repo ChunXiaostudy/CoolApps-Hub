@@ -1,6 +1,39 @@
 {
  "runs": [
   {
+   "time": "2026-12-16T10:14:39.951290+00:00",
+   "sources": {
+    "Product Hunt": {
+     "fetched": 40,
+     "error": null
+    },
+    "Show HN": {
+     "fetched": 20,
+     "error": null
+    },
+    "GitHub": {
+     "fetched": 20,
+     "error": null
+    },
+    "BetaList": {
+     "fetched": 25,
+     "error": null
+    },
+    "少数派": {
+     "fetched": 10,
+     "error": null
+    },
+    "The Verge": {
+     "fetched": 4,
+     "error": null
+    },
+    "Google News · 新产品": {
+     "fetched": 15,
+     "error": null
+    }
+   }
+  },
+  {
    "time": "2026-12-15T16:54:35.565843+00:00",
    "sources": {
     "Product Hunt": {
@@ -428,44 +461,11 @@
      "error": null
     }
    }
-  },
-  {
-   "time": "2026-12-02T18:25:01.266753+00:00",
-   "sources": {
-    "Product Hunt": {
-     "fetched": 40,
-     "error": null
-    },
-    "Show HN": {
-     "fetched": 20,
-     "error": null
-    },
-    "GitHub": {
-     "fetched": 20,
-     "error": null
-    },
-    "BetaList": {
-     "fetched": 25,
-     "error": null
-    },
-    "少数派": {
-     "fetched": 10,
-     "error": null
-    },
-    "The Verge": {
-     "fetched": 6,
-     "error": null
-    },
-    "Google News · 新产品": {
-     "fetched": 15,
-     "error": null
-    }
-   }
   }
  ],
  "streak": {
   "Product Hunt": 0,
-  "Show HN": 1,
+  "Show HN": 0,
   "GitHub": 0,
   "BetaList": 0,
   "少数派": 0,
