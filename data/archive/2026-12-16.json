@@ -2510,7 +2510,13 @@
 "score": 5,
 "key_points": [],
 "day": "2026-12-16",
-"rank": 7.0
+"rank": 7.0,
+"also": [
+{
+"source": "BetaList",
+"link": "https://betalist.com/startups/turnshift?utm_campaign=startup-206743&utm_medium=atom&utm_source=newsfeed"
+}
+]
 },
 {
 "title": "MailCheap",

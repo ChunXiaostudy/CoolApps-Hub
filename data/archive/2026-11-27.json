@@ -56,7 +56,13 @@
 "pricing": "开源",
 "score": 8,
 "day": "2026-11-27",
-"rank": 11.37
+"rank": 11.37,
+"also": [
+{
+"source": "GitHub",
+"link": "https://github.com/nexu-io/opentv"
+}
+]
 },
 {
 "title": "Show HN: Synth Patch Hero",

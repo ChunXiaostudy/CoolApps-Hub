@@ -529,7 +529,13 @@
 "score": 6,
 "key_points": [],
 "day": "2026-12-07",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/onestats"
+}
+]
 },
 {
 "title": "the kluc",
