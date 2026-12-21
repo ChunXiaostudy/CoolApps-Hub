@@ -1,0 +1,109 @@
+{
+ "week": "2026-W51",
+ "range": "2026-12-14 ~ 2026-12-20",
+ "partial": false,
+ "generated": "2026-12-21T07:04:57.356171+00:00",
+ "summary": "本周硬件区有点上头：NoModem 在 5 美元的 ESP32-S3 上用 Wi-Fi 射频实现软件定义 LTE，不要调制解调器芯片也不要 SIM 卡，还附带只收不发的小区扫描[1]；Apple IIe 的 ROM 也有了 MIT 许可的清洁室实现，号称 99% 兼容，前后只花约一周[2]。系统语言 Pomar 也来凑热闹，5 万行代码约 48 毫秒构建、占用 48 MB 内存，变更与内存分配都在调用处可见[17]。\n\n算力这边同样硬核：chonk.cpp 在单张 RTX 3090 上以 107.9 tok/s 跑起 Mistral 5 Nano（95B）[6]；AMDA 是 10MB 的纯 Rust 小工具，让 CUDA 二进制直接跑在 AMD GPU 上，绕开 ROCm[8]。Grad 则用生产环境中的匿名化 LLM 轨迹，来训练小尺寸开放权重模型[5]。\n\n语音与桌面控制这条线热闹得像语音助手开会。freefall 是开源 macOS 语音+屏幕 Agent，模型随便换[3]；opensky 支持语音或文字操作电脑，可接 ChatGPT、Gemini Live 或本地 Ollama 与 Whisper[4]；divemakeup 约 30 MB，是 Go 写的开源桌面助手，能实时语音、点按屏幕标注，默认只读并支持自带 Key 与 MCP[13]；GeminiDock 则把 macOS 的 Gemini.app 变成纯后台、零弹窗的 CLI 与 MCP 子代理[12]。\n\n给 Agent 添砖加瓦的也不少：bob 用单个 1.08 MB 文件、零依赖做 3D 建模、布光与路径追踪[7]；omega 是 Apache-2.0 的 TypeScript 框架，面向长期运行、可自我改进的自主智能体团队[9]；PaperDraw 把论文配图交给 Claude Code、Codex 这类智能体来画[11]。\n\n最后是一批既实用又好玩的项目：Whiteboard 把上规模的 pull request 变成视频加架构图的交互式 RFC，点图示可下钻到逐行 diff[18]；TabRetake 改几行 JSON 或说一句话，AI 就重录网页演示，本地运行、开源免注册[19]。80 岁老人用 AI 打造的 Wisdom Playground 可选 79 种声音一起作答[10]；keytremor 用 MacBook 内置加速度计和陀螺仪推断你敲了什么键[15]；Undertone 靠近超声波在设备间传信，做离线加密通讯[20]；Plumb 则用多智能体做零日漏洞研究，还带真实部署与 RCE 验证[14]。",
+ "items": [
+  {
+   "title": "NoModem",
+   "link": "https://github.com/jonathanmuller/NoModem",
+   "source": "GitHub"
+  },
+  {
+   "title": "Apple IIe ROM 清洁室实现",
+   "link": "https://openii.gs/",
+   "source": "Show HN"
+  },
+  {
+   "title": "freefall",
+   "link": "https://github.com/walidboulanouar/freefall",
+   "source": "GitHub"
+  },
+  {
+   "title": "opensky",
+   "link": "https://github.com/saadkamal/opensky",
+   "source": "GitHub"
+  },
+  {
+   "title": "Grad",
+   "link": "https://github.com/gradiated/grad",
+   "source": "Show HN"
+  },
+  {
+   "title": "chonk.cpp",
+   "link": "https://github.com/V3sr/chonk.cpp",
+   "source": "Show HN"
+  },
+  {
+   "title": "bob",
+   "link": "https://github.com/Bndrwe/bob",
+   "source": "GitHub"
+  },
+  {
+   "title": "AMDA",
+   "link": "https://github.com/cleett/amda",
+   "source": "Show HN"
+  },
+  {
+   "title": "future-agi/omega",
+   "link": "https://github.com/future-agi/omega",
+   "source": "GitHub"
+  },
+  {
+   "title": "Wisdom Playground",
+   "link": "https://wisdomtable.ai/",
+   "source": "Show HN"
+  },
+  {
+   "title": "PaperDraw",
+   "link": "https://github.com/xzx34/PaperDraw",
+   "source": "GitHub"
+  },
+  {
+   "title": "GeminiDock",
+   "link": "https://github.com/hejingzhouai/geminidock",
+   "source": "GitHub"
+  },
+  {
+   "title": "divemakeup",
+   "link": "https://github.com/web-casa/divemakeup",
+   "source": "GitHub"
+  },
+  {
+   "title": "Plumb",
+   "link": "https://github.com/Exploit-Garbage/Plumb",
+   "source": "GitHub"
+  },
+  {
+   "title": "ds-kimi/keytremor",
+   "link": "https://github.com/ds-kimi/keytremor",
+   "source": "GitHub"
+  },
+  {
+   "title": "caramel-2",
+   "link": "https://github.com/naklecha/caramel-2",
+   "source": "GitHub"
+  },
+  {
+   "title": "Pomar",
+   "link": "https://bbodi.github.io/pomarlang/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Whiteboard",
+   "link": "https://whiteboard.build/",
+   "source": "Show HN"
+  },
+  {
+   "title": "TabRetake",
+   "link": "https://github.com/gnawbit/tabretake",
+   "source": "Show HN"
+  },
+  {
+   "title": "Undertone",
+   "link": "https://sparkyniner.github.io/undertone/",
+   "source": "Show HN"
+  }
+ ]
+}
