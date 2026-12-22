@@ -432,7 +432,13 @@
 "pricing": "开源",
 "score": 5,
 "day": "2026-12-21",
-"rank": 8.43
+"rank": 8.43,
+"also": [
+{
+"source": "GitHub",
+"link": "https://github.com/soci-art/3uFPSync-iOS"
+}
+]
 },
 {
 "title": "Helmo",
@@ -1334,7 +1340,13 @@
 "score": 6,
 "key_points": [],
 "day": "2026-12-21",
-"rank": 6.5
+"rank": 6.5,
+"also": [
+{
+"source": "新华网客户端",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYlhsS3FkWVZEWWdaQ0ZybVhzMElkeDl5U216UGxtZGdLZ1ZYZ3o2N3RnWk4tVjlVSU9XRHBvYm52U0VUVXoxWTRjUGRWNk1YczBqZDNvemNGU1FsdnZuRHdLZEdFNVJpQTJmdjAxQUZtSkwxRW5FRmtEY3NDaHlVejROeUpRUmREQzlLelgyZ19EcTI3Y1VITmp3?oc=5"
+}
+]
 },
 {
 "title": "REDMI Note 18全系搭载小米澎湃OS 4，主打APP启动更快",
