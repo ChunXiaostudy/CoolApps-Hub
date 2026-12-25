@@ -488,7 +488,13 @@
 "pricing": "免费",
 "score": 5,
 "day": "2026-12-23",
-"rank": 8.4
+"rank": 8.4,
+"also": [
+{
+"source": "GitHub",
+"link": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+}
+]
 },
 {
 "title": "Tidy Pane",
