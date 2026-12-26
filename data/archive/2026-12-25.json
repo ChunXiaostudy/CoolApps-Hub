@@ -33,7 +33,13 @@
 "pricing": "开源",
 "score": 8,
 "day": "2026-12-25",
-"rank": 11.46
+"rank": 11.46,
+"also": [
+{
+"source": "BetaList",
+"link": "https://betalist.com/startups/alma?utm_campaign=startup-200727&utm_medium=atom&utm_source=newsfeed"
+}
+]
 },
 {
 "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
@@ -1128,7 +1134,13 @@
 "score": 6,
 "key_points": [],
 "day": "2026-12-25",
-"rank": 8.0
+"rank": 8.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/the-weather-channel"
+}
+]
 },
 {
 "title": "Picgrow – Upload a blurry photo and get a print-ready result in seconds for free",
