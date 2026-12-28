@@ -27,7 +27,13 @@
 "pricing": "开源",
 "score": 8,
 "day": "2026-12-27",
-"rank": 11.5
+"rank": 11.5,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/blood-browser"
+}
+]
 },
 {
 "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
