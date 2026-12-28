@@ -1,0 +1,109 @@
+{
+ "week": "2026-W52",
+ "range": "2026-12-21 ~ 2026-12-27",
+ "partial": false,
+ "generated": "2026-12-28T07:56:32.262532+00:00",
+ "summary": "本周浏览器有点“不务正业”。Canvas Browser 把标签页摊到无限画布上，Space 键切回专注模式，适合顺着线索一路翻 [1]；Elaris 想找回 Arc 的手感，底层换成 Ladybird 引擎 [20]。blood-browser 用 Blood 语言从零写出单文件无头浏览器，还兼容 Playwright、Puppeteer、Selenium 与 MCP [4]。\n\n本地 AI 继续往“住在自己机器里”走。Inferrax 用 Rust 和 Metal 4.1，在 23 GiB 内存下跑 95B MoE 模型 [5]；Skyfall 由 Gemma 与 Apple Core AI 驱动，能看懂屏幕并给操作建议，数据不上云 [6]。skyphone 把安卓画面通过 WebRTC 串给 ChatGPT 实时计算机操作引擎 [13]，Dardo 用本地语音识别配自选模型 [17]，alma 则给 herdr 做了五端 GUI 客户端 [7]。t3os 更激进，直接做跑在自家小主机上的“Agent 操作系统”，不过还在早期 alpha [15]。\n\n硬件这边既有奇想也有硬活。有人让 OPPO Pad Mini 跑起原生 macOS 27.3，并附启动镜像和双启动指南 [3]；Mighty Camera 把激光雷达与 SLAM 塞进面向无人机和机器人的微型相机 [9]。ESP-DECT 在 5 美元的 ESP32-S3 上实现 DECT 基站 [11]，ChipCell 用单芯片做出 LTE 基站并通过 4G 向手机提供网页 [12]。\n\n数据和协议也有新玩法。免费欧盟股票价格 API 借 MiFID II 规则，提供欧盟及英国股市成交价格与交易记录 [2]；PCP 想用一个链接就让任何 Web-LLM 读写你控制的数据，无需插件或 SDK [10]。\n\n最后是些小而美的精神角落。Berlin Wall 3D 把柏林墙最后 5.3 公里连同 1984 年的涂鸦搬进浏览器 [8]；Random Earth 让你转地球随机降落，还能按国家、城堡、火山筛选并逛别人的发现画廊 [16]；Wikimile 把带经纬度的维基百科文章变成必须走到现场才能收集的隐藏卡片 [19]。",
+ "items": [
+  {
+   "title": "Canvas Browser",
+   "link": "https://news.ycombinator.com/item?id=50975131",
+   "source": "Show HN"
+  },
+  {
+   "title": "Free EU stock prices API",
+   "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "source": "Show HN"
+  },
+  {
+   "title": "OPPO Pad Mini macOS Release",
+   "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "source": "GitHub"
+  },
+  {
+   "title": "blood-browser",
+   "link": "https://github.com/context-dot-dev/blood-browser",
+   "source": "GitHub"
+  },
+  {
+   "title": "Inferrax",
+   "link": "https://github.com/erfanzar/inferrex",
+   "source": "Show HN"
+  },
+  {
+   "title": "Skyfall",
+   "link": "https://github.com/PycKamil/skyfall",
+   "source": "GitHub"
+  },
+  {
+   "title": "alma",
+   "link": "https://github.com/yetone/alma",
+   "source": "GitHub"
+  },
+  {
+   "title": "Berlin Wall 3D",
+   "link": "https://mackgrenfell.com/berlin-wall",
+   "source": "Show HN"
+  },
+  {
+   "title": "Mighty Camera",
+   "link": "https://mightycamera.com/pro",
+   "source": "Show HN"
+  },
+  {
+   "title": "PCP (Pirate Context Protocol)",
+   "link": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "source": "Show HN"
+  },
+  {
+   "title": "ESP-DECT",
+   "link": "https://github.com/gianklug/esp-dect",
+   "source": "Show HN"
+  },
+  {
+   "title": "ChipCell",
+   "link": "https://github.com/whstudio123/ChipCell",
+   "source": "GitHub"
+  },
+  {
+   "title": "skyphone",
+   "link": "https://github.com/qybaihe/skyphone",
+   "source": "GitHub"
+  },
+  {
+   "title": "PawMuse（爪语）",
+   "link": "https://github.com/ConnorAILaurent/PawMuse",
+   "source": "GitHub"
+  },
+  {
+   "title": "t3os",
+   "link": "https://github.com/pingdotgg/t3os",
+   "source": "GitHub"
+  },
+  {
+   "title": "Random Earth",
+   "link": "https://random.earth/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Dardo",
+   "link": "https://github.com/manurueda/dardo",
+   "source": "Show HN"
+  },
+  {
+   "title": "Kiri",
+   "link": "https://github.com/ErikHellman/kiri/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Wikimile",
+   "link": "https://wikimile.com/",
+   "source": "Show HN"
+  },
+  {
+   "title": "Elaris",
+   "link": "https://www.elarisbrowser.com/",
+   "source": "Show HN"
+  }
+ ]
+}
