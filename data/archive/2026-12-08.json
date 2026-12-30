@@ -1161,7 +1161,13 @@
 "score": 5,
 "key_points": [],
 "day": "2026-12-08",
-"rank": 7.0
+"rank": 7.0,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/cloudy-7"
+}
+]
 },
 {
 "title": "Coet – Get licensed professionals to review your AI agent’s regulated work",
