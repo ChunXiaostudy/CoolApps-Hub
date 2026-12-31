@@ -208,7 +208,13 @@
 "pricing": "未知",
 "score": 8,
 "day": "2026-12-30",
-"rank": 11.12
+"rank": 11.12,
+"also": [
+{
+"source": "GitHub",
+"link": "https://github.com/colombo-77/Trapman"
+}
+]
 },
 {
 "title": "andrew-babo/gflow4ai",
