@@ -87,7 +87,13 @@
 "pricing": "未知",
 "score": 8,
 "day": "2026-12-29",
-"rank": 11.16
+"rank": 11.16,
+"also": [
+{
+"source": "Product Hunt",
+"link": "https://www.producthunt.com/products/meta"
+}
+]
 },
 {
 "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
